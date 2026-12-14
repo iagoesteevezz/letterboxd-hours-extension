@@ -154,3 +154,5 @@ chrome.storage.local.clear()
 ---
 
 Made by [Iago Estévez](https://github.com/iagoesteevezz). Issues and PRs welcome.
+
+
